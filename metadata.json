@@ -1,0 +1,6 @@
+{
+  "name": "Hotel The Vibez Inn",
+  "description": "Experience comfort, luxury, and exceptional hospitality at Hotel The Vibez Inn. A premium women-owned boutique hotel, restaurant, and banquet hall in Tilhari, Jabalpur, Madhya Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
